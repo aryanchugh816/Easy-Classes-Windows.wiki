@@ -1,0 +1,20 @@
+# **Easy Classes**
+
+Easy Classes is a simple software that reduces your stress by attending your online classes for you.
+
+## Insert Image
+
+## Features
+
+  - Just one simple setup and the rest is taken care of by the software 
+  - Integration with **Vtop** and **Microsoft Teams**
+  - Automatically classes are attended so your attendance doesn't take a toll
+  - Email notification if the software cannot enter your class
+  - Easy to use UI design to get real-time updates and interaction
+  - Runs in the background while you can work without disturbance or worrying about your classes
+
+
+## Future Updates
+- Handling of Microsoft Teams form for attendance or questions
+- Real-Time attendance through pre-recorded voice
+- Sending automated texts in the chatbox for question answering
