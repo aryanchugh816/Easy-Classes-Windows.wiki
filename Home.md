@@ -4,6 +4,8 @@ Easy Classes is a simple software that reduces your stress by attending your onl
 
 ## Insert Image
 
+## **It is a fully packaged software and not a script with dependencies**
+
 ## Features
 
   - Just one simple setup and the rest is taken care of by the software 
