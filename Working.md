@@ -1,5 +1,7 @@
 # Working
 
+### Remember to open this application at least 2 minutes before your classes start
+
 - You can interact with the final page to see details about your classes and the specific class banner will turn green if the class is currently running
 - Software will notify you when there is any sort of error in joining the class
 - It will also send an email to your Microsoft account if any error occurs
