@@ -2,7 +2,7 @@
 
 Easy Classes is a simple software that reduces your stress by attending your online classes for you.
 
-## Insert Image
+![Easy Classes](https://github.com/aryanchugh816/Easy-Classes-Windows/blob/master/Pictures/icon_white_bg.jpg)
 
 ## **It is a fully packaged software and not a script with dependencies**
 
